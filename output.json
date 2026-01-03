@@ -1,0 +1,38 @@
+{
+  "executive_summary": "The product planning session focused on the new feature launch, discussing its tight timeline and resource requirements. Key tasks were assigned to ensure progress on design, development, pricing research, testing, and documentation. The team agreed to meet again next week to review progress.",
+  "key_discussion_points": [
+    "New feature launch timeline and resource needs",
+    "Requirement for an additional developer",
+    "Completion of design mockups",
+    "Research on the pricing model and competitors",
+    "Setup of the testing framework",
+    "Update of product documentation"
+  ],
+  "action_items": [
+    {
+      "task": "Find an additional developer and reach out to HR",
+      "owner": "John",
+      "due_date": "2024-01-22"
+    },
+    {
+      "task": "Get design mockups ready",
+      "owner": "Lisa",
+      "due_date": "2024-01-19"
+    },
+    {
+      "task": "Research competitor pricing and prepare a report",
+      "owner": "Mike",
+      "due_date": "2024-01-22"
+    },
+    {
+      "task": "Set up the testing framework",
+      "owner": "John",
+      "due_date": "2024-01-20"
+    },
+    {
+      "task": "Update the documentation",
+      "owner": "Sarah",
+      "due_date": "2024-01-25"
+    }
+  ]
+}
